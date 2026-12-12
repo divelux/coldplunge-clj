@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>net.clojars.divelux</groupId>
+  <artifactId>coldplunge</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+  <name>coldplunge</name>
+  <description>Cold plunge math in Clojure: ice needed to cool a tub, tub volume and fill line, chiller electricity cost by U.S. state. No dependencies.</description>
+  <url>https://diveluxwellness.com/tools/</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
+  <organization>
+    <name>DIVELUX Wellness</name>
+    <url>https://diveluxwellness.com/</url>
+  </organization>
+  <scm>
+    <connection>scm:git:https://github.com/divelux/coldplunge-clj.git</connection>
+    <url>https://github.com/divelux/coldplunge-clj</url>
+    <tag>v1.0.0</tag>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>org.clojure</groupId>
+      <artifactId>clojure</artifactId>
+      <version>1.11.1</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+</project>
