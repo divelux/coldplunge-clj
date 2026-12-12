@@ -3,7 +3,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>net.clojars.divelux</groupId>
   <artifactId>coldplunge</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <packaging>jar</packaging>
   <name>coldplunge</name>
   <description>Cold plunge math in Clojure: ice needed to cool a tub, tub volume and fill line, chiller electricity cost by U.S. state. No dependencies.</description>
@@ -21,7 +21,7 @@
   <scm>
     <connection>scm:git:https://github.com/divelux/coldplunge-clj.git</connection>
     <url>https://github.com/divelux/coldplunge-clj</url>
-    <tag>v1.0.0</tag>
+    <tag>v1.0.1</tag>
   </scm>
   <dependencies>
     <dependency>

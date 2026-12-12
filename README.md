@@ -12,9 +12,9 @@ The same formulas power the free [cold plunge calculators](https://diveluxwellne
 
 ```clojure
 ;; deps.edn
-net.clojars.divelux/coldplunge {:mvn/version "1.0.0"}
+net.clojars.divelux/coldplunge {:mvn/version "1.0.1"}
 ;; Leiningen
-[net.clojars.divelux/coldplunge "1.0.0"]
+[net.clojars.divelux/coldplunge "1.0.1"]
 ```
 
 ## Use
